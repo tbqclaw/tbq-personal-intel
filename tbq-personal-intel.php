@@ -3,7 +3,7 @@
  * Plugin Name: TBQ Personal Intel
  * Plugin URI:  https://github.com/tbqclaw/tbq-personal-intel
  * Description: Custom post type for personal AI, PM, and career intelligence — kept separate from the main posts stream.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Q (TBQ)
  * Author URI:  https://tbq.newspackstaging.com
  * License:     GPL v2 or later
